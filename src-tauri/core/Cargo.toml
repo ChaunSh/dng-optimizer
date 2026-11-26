@@ -1,0 +1,18 @@
+[package]
+name = "dng-core"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.77"
+description = "DNG preview rewriting and duplicate-JPG planning core"
+
+[lib]
+name = "dng_core"
+path = "src/lib.rs"
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+kamadak-exif = "0.6"
+image = { version = "0.25", default-features = false, features = ["jpeg"] }
+jpeg-encoder = "0.6"
+trash = "5"
+base64 = "0.22"
